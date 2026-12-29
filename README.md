@@ -15,6 +15,15 @@ T12 tips, designed in Altium Designer.
 | Sleep detection | Shake sensor input |
 | Connector       | GX12, 5-pin |
 
+## PCB
+| Top | Bottom |
+|:---:|:---:|
+| ![Top](docs/top.png) | ![Bottom](docs/bot.png) |
+
+![PCB layout](docs/layout.png)
+
+## Schematic
+![Schematic](docs/schematic.png) 
 ## Files
 - [Schematic (PDF)](docs/schematic.pdf)
 - `T12.PrjPcb`: Altium project

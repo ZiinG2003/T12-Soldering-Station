@@ -1,0 +1,8 @@
+Added Component: Designator=U?(TO170P1510X470-6N)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/LM2596R-5.0/TAEJIN/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "taejin technology"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "LM2596R-5.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "Package"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/LM2596R-5.0/TAEJIN/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Member To Class: ClassName=T12_sch Member=Component U? LM2596R-5.0

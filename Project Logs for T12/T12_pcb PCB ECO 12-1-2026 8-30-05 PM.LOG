@@ -1,0 +1,52 @@
+Added Component: Designator=MP1(WE-SMSA_78614110360)
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "{'manufacturer': u'W\xfcrth Elektronik'}"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "78614110360"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=MP2(WE-SMSA_78614110360)
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "{'manufacturer': u'W\xfcrth Elektronik'}"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "78614110360"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=MP3(WE-SMSA_78614110360)
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "{'manufacturer': u'W\xfcrth Elektronik'}"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "78614110360"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=MP4(WE-SMSA_78614110360)
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "{'manufacturer': u'W\xfcrth Elektronik'}"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "78614110360"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Pin To Net: NetName=NetMP1_1 Pin=MP1-1
+Added Pin To Net: NetName=NetMP1_1 Pin=MP1-2
+Added Pin To Net: NetName=NetMP1_1 Pin=MP1-3
+Added Pin To Net: NetName=NetMP1_1 Pin=MP1-4
+Added Net: Name=NetMP1_1
+Added Pin To Net: NetName=NetMP2_1 Pin=MP2-1
+Added Pin To Net: NetName=NetMP2_1 Pin=MP2-2
+Added Pin To Net: NetName=NetMP2_1 Pin=MP2-3
+Added Pin To Net: NetName=NetMP2_1 Pin=MP2-4
+Added Net: Name=NetMP2_1
+Added Pin To Net: NetName=NetMP3_1 Pin=MP3-1
+Added Pin To Net: NetName=NetMP3_1 Pin=MP3-2
+Added Pin To Net: NetName=NetMP3_1 Pin=MP3-3
+Added Pin To Net: NetName=NetMP3_1 Pin=MP3-4
+Added Net: Name=NetMP3_1
+Added Pin To Net: NetName=NetMP4_1 Pin=MP4-1
+Added Pin To Net: NetName=NetMP4_1 Pin=MP4-2
+Added Pin To Net: NetName=NetMP4_1 Pin=MP4-3
+Added Pin To Net: NetName=NetMP4_1 Pin=MP4-4
+Added Net: Name=NetMP4_1
+Added Member To Class: ClassName=T12_sch Member=Component MP1 WE-SMSA_M3
+Added Member To Class: ClassName=T12_sch Member=Component MP2 WE-SMSA_M3
+Added Member To Class: ClassName=T12_sch Member=Component MP3 WE-SMSA_M3
+Added Member To Class: ClassName=T12_sch Member=Component MP4 WE-SMSA_M3

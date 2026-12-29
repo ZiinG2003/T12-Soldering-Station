@@ -1,0 +1,8 @@
+Change Component Footprint: Designator=D6 Old Footprint=LEDRD254W50D305H520P New Footprint=LEDSC160X80X70L45N
+Change component parameters: Designator = "D6" ("D6"); Footprint = "LEDRD254W50D305H520P"; UniqueID = "\PQDEJKHA" ("\PQDEJKHA")
+Change component parameters (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/598-8081-107F/Dialight/view-part/?ref=eda"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MF"; Value = "Dialight"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MP"; Value = "598-8081-107F"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "0603 Dialight"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/598-8081-107F/Dialight/view-part/?ref=snap"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"

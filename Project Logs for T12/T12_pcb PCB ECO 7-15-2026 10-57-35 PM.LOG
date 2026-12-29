@@ -1,0 +1,9 @@
+Change Component Footprint: Designator=D Old Footprint=DIOM7959X265N New Footprint=DIOM5226X240N
+Change Component Comment : Designator=D Old Comment=SS34 New Comment=ss54
+Change component parameters: Designator = "D" ("D"); Footprint = "DIOM7959X265N"; UniqueID = "\UHNRQKDN" ("\UHNRQKDN")
+Change component parameters (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/S1M-13-F/Diodes+Inc./view-part/?ref=eda"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MF"; Value = "Diodes Inc."; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MP"; Value = "S1M-13-F"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "DO-214 Diodes Inc."; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/S1M-13-F/Diodes+Inc./view-part/?ref=snap"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"

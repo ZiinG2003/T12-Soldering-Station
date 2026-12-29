@@ -1,0 +1,43 @@
+Removed Pin From Net: NetName=GND Pin=HD1-1
+Removed Pin From Net: NetName=NetC4_2 Pin=HD1-2
+Removed Pin From Net: NetName=3v3 Pin=MP3-1
+Removed Pin From Net: NetName=3v3 Pin=MP3-1
+Removed Pin From Net: NetName=3v3 Pin=MP3-1
+Removed Pin From Net: NetName=3v3 Pin=MP3-2
+Removed Pin From Net: NetName=3v3 Pin=MP3-3
+Removed Pin From Net: NetName=3v3 Pin=MP3-4
+Removed Pin From Net: NetName=3v3 Pin=MP3-5
+Removed Pin From Net: NetName=3v3 Pin=MP3-6
+Removed Pin From Net: NetName=3v3 Pin=MP3-7
+Removed Pin From Net: NetName=3v3 Pin=MP3-8
+Change Component Footprint: Designator=MP1 Old Footprint= New Footprint=WE-SMSA_78614030360
+Change Component Footprint: Designator=MP2 Old Footprint= New Footprint=WE-SMSA_78614030360
+Change Component Footprint: Designator=MP3 Old Footprint= New Footprint=WE-SMSA_78614030360
+Change Component Footprint: Designator=MP4 Old Footprint= New Footprint=WE-SMSA_78614030360
+Change Component Description : Designator=D6 Old Description=LED; 0603 SMT LED,GREEN,INGAN,WATER CLEAR LENS,140 DEG VIEWING ANGLE New Description=LED; 0603 SMT LED,GREEN,INGAN,WATER CLEAR LENS,140 DEG VIEWING ANGLE | Dialight 598-8081-107F
+Change Component Description : Designator=U4 Old Description=Microchip MCP601T-E/OT Op Amp, 2.8MHz Rail-Rail, 2.7 - 6 V, 5-Pin SOT-23 New Description=Microchip MCP601T-E/OT Op Amp, 2.8MHz Rail-Rail, 2.7 - 6 V, 5-Pin SOT-23 | Microchip Technology Inc. MCP601T-E/OT
+Change Component Description : Designator=RT1 Old Description=NTC Thermistors,NTC Ni 0.4 lead 10K 1% bulk e3 New Description=NTC Thermistors,NTC Ni 0.4 lead 10K 1% bulk e3 | Vishay Dale NTCLE203E3103FB0
+Change Component Description : Designator=D4 Old Description=Ovlaw4Cb7 White LED 3mm (T-1) Round Lens Through Hole Package New Description=Ovlaw4Cb7 White LED 3mm (T-1) Round Lens Through Hole Package | Optek (TT Electronics) OVLAW4CB7
+Change Component Description : Designator=D5 Old Description=Ovlaw4Cb7 White LED 3mm (T-1) Round Lens Through Hole Package New Description=Ovlaw4Cb7 White LED 3mm (T-1) Round Lens Through Hole Package | Optek (TT Electronics) OVLAW4CB7
+Added Pin To Net: NetName=NetC4_2 Pin=HD1-1
+Added Pin To Net: NetName=GND Pin=HD1-2
+Added Pin To Net: NetName=NetMP1_1 Pin=MP1-1
+Added Pin To Net: NetName=NetMP1_1 Pin=MP1-2
+Added Pin To Net: NetName=NetMP1_1 Pin=MP1-3
+Added Pin To Net: NetName=NetMP1_1 Pin=MP1-4
+Added Pin To Net: NetName=NetMP2_1 Pin=MP2-1
+Added Pin To Net: NetName=NetMP2_1 Pin=MP2-2
+Added Pin To Net: NetName=NetMP2_1 Pin=MP2-3
+Added Pin To Net: NetName=NetMP2_1 Pin=MP2-4
+Added Pin To Net: NetName=NetMP3_1 Pin=MP3-1
+Added Pin To Net: NetName=NetMP3_1 Pin=MP3-2
+Added Pin To Net: NetName=NetMP3_1 Pin=MP3-3
+Added Pin To Net: NetName=NetMP3_1 Pin=MP3-4
+Added Pin To Net: NetName=NetMP4_1 Pin=MP4-1
+Added Pin To Net: NetName=NetMP4_1 Pin=MP4-2
+Added Pin To Net: NetName=NetMP4_1 Pin=MP4-3
+Added Pin To Net: NetName=NetMP4_1 Pin=MP4-4
+Added Member To Class: ClassName=T12_sch Member=Component MP1
+Added Member To Class: ClassName=T12_sch Member=Component MP2
+Added Member To Class: ClassName=T12_sch Member=Component MP3
+Added Member To Class: ClassName=T12_sch Member=Component MP4

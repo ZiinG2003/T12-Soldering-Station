@@ -31,6 +31,6 @@ T12 tips, designed in Altium Designer.
 
 ## Roadmap
 - [x] Schematic
-- [ ] PCB layout review
+- [x] PCB layout review
 - [ ] Board assembly and power-on test
 - [ ] Firmware

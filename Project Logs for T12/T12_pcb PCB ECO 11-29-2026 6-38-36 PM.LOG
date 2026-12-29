@@ -1,5 +1,0 @@
-Removed Pin From Net: NetName=GND Pin=D-A
-Removed Member From Class: ClassName=T12_sch Member=D
-Added Pin To Net: NetName=NetD7_C Pin=L1-1
-Added Pin To Net: NetName=NetD7_C Pin=U3-2
-Added Net: Name=NetD7_C

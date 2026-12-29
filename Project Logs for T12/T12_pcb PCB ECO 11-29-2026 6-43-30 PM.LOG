@@ -1,6 +1,0 @@
-Change Component Designator: OldDesignator=D? NewDesignator=D7
-Added Pin To Net: NetName=GND Pin=D7-A
-Added Pin To Net: NetName=NetD7_C Pin=D7-C
-Added Pin To Net: NetName=NetD7_C Pin=L1-1
-Added Pin To Net: NetName=NetD7_C Pin=U3-2
-Added Net: Name=NetD7_C

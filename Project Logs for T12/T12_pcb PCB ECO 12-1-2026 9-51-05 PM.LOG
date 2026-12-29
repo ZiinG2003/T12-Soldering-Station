@@ -1,5 +1,0 @@
-Removed Pin From Net: NetName=NetP1_1 Pin=P3-4
-Removed Pin From Net: NetName=NetP1_1 Pin=U1-29
-Added Pin To Net: NetName=NetP3_4 Pin=P3-4
-Added Pin To Net: NetName=NetP3_4 Pin=U1-29
-Added Net: Name=NetP3_4
